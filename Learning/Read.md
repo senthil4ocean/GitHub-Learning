@@ -22,3 +22,5 @@ Learning in progress.
 Successfully created my first Git repository.
 
 I have also learned file staging and commits.
+
+Also I have tried and downloaeded the clone of the Project
