@@ -19,3 +19,6 @@ Your Name
 ## Status
 
 Learning in progress.
+Successfully created my first Git repository.
+
+I have also learned file staging and commits.
